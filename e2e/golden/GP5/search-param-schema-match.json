@@ -1,0 +1,12 @@
+{
+  "results": {
+    "queries": false,
+    "scope": false,
+    "source": true,
+    "offset": false,
+    "sort": true,
+    "after": false,
+    "zeroTimeline": false,
+    "zeroRelevance": true
+  }
+}

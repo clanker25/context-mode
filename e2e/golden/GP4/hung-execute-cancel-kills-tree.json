@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Timed out after 500 ms. Fix: pass ctx_execute a larger timeoutMs, or background: true if you need no output."
+    }
+  ],
+  "isError": true
+}
